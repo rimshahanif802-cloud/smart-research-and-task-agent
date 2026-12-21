@@ -17,7 +17,7 @@ The LLM (`openai/gpt-oss-20b` on Groq) chooses which tool to use. `MemorySaver` 
 
 ## Setup
 1. Get API keys from [Groq](https://console.groq.com) and [Tavily](https://app.tavily.com).
-2. Upload `Langgraph_Career_Agent.ipynb` to [Google Colab](https://colab.research.google.com).
+2. Upload `Rimsha Hanif.ipynb` to [Google Colab](https://colab.research.google.com).
 3. In Colab Secrets (key icon), add `GROQ_API_KEY` and `TAVILY_API_KEY`, then enable notebook access.
 4. Click **Runtime → Run all**.
 
